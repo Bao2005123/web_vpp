@@ -1,0 +1,86 @@
+2026-03-05T07:52:51+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: hit ViewContent
+2026-03-05T07:52:51+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: Missing option "access_token"
+2026-03-05T07:52:53+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: hit ViewContent
+2026-03-05T07:52:53+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: Missing option "access_token"
+2026-03-05T07:53:18+00:00 DEBUG Tt4b_Pixel_Class::inject_add_to_cart_event: hit AddToCart
+2026-03-05T07:53:18+00:00 DEBUG Tt4b_Pixel_Class::inject_add_to_cart_event: Missing option "access_token"
+2026-03-05T07:53:18+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: hit ViewContent
+2026-03-05T07:53:18+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: Missing option "access_token"
+2026-03-05T07:53:42+00:00 DEBUG Tt4b_Pixel_Class::inject_initiate_checkout_event: hit InitiateCheckout
+2026-03-05T07:53:42+00:00 DEBUG Tt4b_Pixel_Class::inject_initiate_checkout_event: Missing option "access_token"
+2026-03-05T07:53:46+00:00 DEBUG Tt4b_Pixel_Class::inject_initiate_checkout_event: hit InitiateCheckout
+2026-03-05T07:53:46+00:00 DEBUG Tt4b_Pixel_Class::inject_initiate_checkout_event: Missing option "access_token"
+2026-03-05T08:14:10+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: hit ViewContent
+2026-03-05T08:14:10+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: Missing option "access_token"
+2026-03-05T14:27:05+00:00 DEBUG Tt4b_Pixel_Class::inject_initiate_checkout_event: hit InitiateCheckout
+2026-03-05T14:27:05+00:00 DEBUG Tt4b_Pixel_Class::inject_initiate_checkout_event: Missing option "access_token"
+2026-03-05T14:27:49+00:00 DEBUG Tt4b_Pixel_Class::inject_purchase_event: hit Purchase
+2026-03-05T14:27:49+00:00 DEBUG Tt4b_Pixel_Class::inject_purchase_event: Missing option "access_token"
+2026-03-05T15:34:27+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: hit ViewContent
+2026-03-05T15:34:27+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: Missing option "access_token"
+2026-03-05T15:35:21+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: hit ViewContent
+2026-03-05T15:35:21+00:00 DEBUG Tt4b_Pixel_Class::inject_view_content_event: Missing option "access_token"
+2026-03-05T16:26:36+00:00 DEBUG POST: https://business-api.tiktok.com/tbp/v2.0/business_profile/disconnect?external_data=
+
+{"business_platform":"WOO_COMMERCE","external_business_id":"tt4b_woocommerce_6972e4b0aed03"}
+ ajax: no
+2026-03-05T16:26:36+00:00 DEBUG Tt4b_Mapi_Class::tbp_post: Response: 
+
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Content-Length: 95
+X-Api-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740029169927169
+X-Domain-Change-Info: We have moved to the new domain business-api.tiktok.com for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-Tt-Logid: 202603060026361EE3BDB91F60D5041B19
+Access-Control-Expose-Headers: x-tt-traceflag,x-tt-logid
+x-tt-trace-host: 012b693de46cdef7f5282909e5b37e197f8b8b85beb1205ef8e32f5b2ccd4d0cf80165726ed65f55f632501c1a2add04972ab272c007c06412f9bdd484e74bdf001e4c79321bfbadf73795f31090caabc4651d42d356e07297e33ee86a14f4a81fbc2c0b4864604693ad69a16b7c30ed5c
+x-tt-trace-id: 00-2603060026361EE3BDB91F60D5041B19-5BC668B46A718AB1-00
+Server: TLB
+X-Origin-Response-Time: 9,173.222.132.134
+X-Akamai-Request-ID: 22c6e862.484f6438
+Expires: Thu, 05 Mar 2026 16:26:36 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Thu, 05 Mar 2026 16:26:36 GMT
+X-Cache: TCP_MISS from a183-80-211-150.deploy.akamaitechnologies.com (AkamaiGHost/22.4.3-ed4bb39d9a154b0db9134aee8c972b76) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a173-222-132-134.deploy.akamaitechnologies.com (AkamaiGHost/22.4.3-ed4bb39d9a154b0db9134aee8c972b76) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=47, origin; dur=9
+Server-Timing: inner; dur=6
+X-Parent-Response-Time: 53,183.80.211.150
+
+{"code":40001,"message":"Permission denied.","request_id":"202603060026361EE3BDB91F60D5041B19"}
+
+2026-03-05T16:26:36+00:00 DEBUG POST: https://business-api.tiktok.com/tbp/v2.0/shop/connection/disconnect?external_data=
+
+--- EMPTY STRING ---
+ ajax: no
+2026-03-05T16:26:36+00:00 DEBUG Tt4b_Mapi_Class::tts_shop_disconnect: Response: 
+
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Content-Length: 95
+X-Api-Deprecation-Info: API for Business Version 1.3 is now live. To avoid disruption to your business, we recommend you migrate all calls to v1.3 as soon as possible. Please visit our migration guide for more details: https://ads.tiktok.com/marketing_api/docs?id=1740029169927169
+X-Domain-Change-Info: We have moved to the new domain business-api.tiktok.com for API services after the Platform Upgrade on 09/30/2021. Please update all of your requests with the new domain if you haven't done so already. For more information, please visit https://ads.tiktok.com/marketing_api/docs?rid=esb88xalm6m&id=1709207085043713
+X-Tt-Logid: 20260306002636CEA779323930A5787983
+Access-Control-Expose-Headers: x-tt-traceflag,x-tt-logid
+x-tt-trace-host: 012b693de46cdef7f5282909e5b37e197fe48fbebe95b2e92c7cf25ae86ed8594cef831b003badda7198d73d3605eeb2767a3f36777f389bb76083f1b542e1d48f5e5067717cc6df2041ffc73364678028662bc49815e1aaa390d7d293bb9ae868f3c98fe0e1851d02ca1d09acd89cfc69
+x-tt-trace-id: 00-260306002636CEA779323930A5787983-25DF4F1888E11ED3-00
+Server: TLB
+X-Origin-Response-Time: 11,23.52.131.81
+X-Akamai-Request-ID: 3e68d234.6d5184fc
+Expires: Thu, 05 Mar 2026 16:26:36 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Thu, 05 Mar 2026 16:26:36 GMT
+X-Cache: TCP_MISS from a183-80-211-159.deploy.akamaitechnologies.com (AkamaiGHost/22.4.3-ed4bb39d9a154b0db9134aee8c972b76) (-)
+Connection: close
+X-Cache-Remote: TCP_MISS from a23-52-131-81.deploy.akamaitechnologies.com (AkamaiGHost/22.4.3-ed4bb39d9a154b0db9134aee8c972b76) (-)
+x-tt-trace-tag: id=16;cdn-cache=miss;type=dyn
+Server-Timing: cdn-cache; desc=MISS, edge; dur=51, origin; dur=11
+Server-Timing: inner; dur=6
+X-Parent-Response-Time: 60,183.80.211.159
+
+{"code":40001,"message":"Permission denied.","request_id":"20260306002636CEA779323930A5787983"}
+

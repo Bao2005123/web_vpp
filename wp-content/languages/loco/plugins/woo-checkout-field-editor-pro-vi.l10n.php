@@ -1,0 +1,3 @@
+<?php
+return ['project-id-version'=>'Checkout Field Editor for WooCommerce 2.1.6','report-msgid-bugs-to'=>'https://wordpress.org/support/plugin/woo-checkout-field-editor-pro','last-translator'=>'','language-team'=>'Tiếng Việt','mime-version'=>'1.0','content-type'=>'text/plain; charset=UTF-8','content-transfer-encoding'=>'8bit','pot-creation-date'=>'2026-01-11T19:23:12+00:00','po-revision-date'=>'2026-03-06 15:19+0000','x-generator'=>'Loco https://localise.biz/','x-domain'=>'woo-checkout-field-editor-pro
+','language'=>'vi','plural-forms'=>'nplurals=1; plural=0;','x-loco-version'=>'2.8.1; wp-6.9.1; php-8.2.12','messages'=>[]];
