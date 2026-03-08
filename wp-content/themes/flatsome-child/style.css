@@ -8,6 +8,47 @@ Version: 3.0
 
 /*************** ADD CUSTOM CSS HERE.   ***************/
 
+/* Nút Xem nhanh dùng chung style với .quick-view */
+.product .quick-view-link {
+	display: inline-block;
+}
+
+/* Tắt Flickity viewport - khối Bút viết hiển thị dạng lưới thay vì slider */
+#row-179409286 + .row-slider.flickity-enabled .flickity-viewport {
+	height: auto !important;
+	overflow: visible !important;
+}
+#row-179409286 + .row-slider.flickity-enabled .flickity-slider {
+	transform: none !important;
+	display: flex !important;
+	flex-wrap: wrap !important;
+	position: relative !important;
+}
+#row-179409286 + .row-slider.flickity-enabled .flickity-slider .col {
+	position: relative !important;
+	left: auto !important;
+	top: auto !important;
+}
+/* Cột lưới: 4 cột desktop, 3 tablet, 2 mobile */
+#row-179409286 + .row-slider.flickity-enabled .flickity-slider .col {
+	flex: 0 0 25%;
+	max-width: 25%;
+}
+@media (max-width: 849px) {
+	#row-179409286 + .row-slider.flickity-enabled .flickity-slider .col {
+		flex: 0 0 33.333%;
+		max-width: 33.333%;
+	}
+}
+@media (max-width: 549px) {
+	#row-179409286 + .row-slider.flickity-enabled .flickity-slider .col {
+		flex: 0 0 50%;
+		max-width: 50%;
+	}
+}
+#row-179409286 + .row-slider.flickity-enabled .flickity-button {
+	display: none !important;
+}
 
 @media only screen and (max-width: 48em) {
 /*************** ADD MOBILE ONLY CSS HERE  ***************/
